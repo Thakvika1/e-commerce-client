@@ -57,6 +57,7 @@ const EditProfile = () => {
       label: 'Phone Number',
       type: 'text',
       placeholder: 'Phone Number',
+      required: false,
     },
   ]
 
@@ -150,6 +151,7 @@ const EditProfile = () => {
                   handleChange={handleChange}
                   type={item.type}
                   value={formData[item.name]}
+                  required={item.required}
                   className={errorBorderClass(errors, item.name)}
                 />
                 {getFieldError(errors, item.name) && (

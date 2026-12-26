@@ -41,7 +41,19 @@ export const productApi = createApi({
     // get product by id
     getProductById: builder.query({
       query: (id) => `product/${id}`,
+
+      //  Put a label on the cached result
       providesTags: (result, error, id) => [{ type: 'Product', id }],
+    }),
+
+    // delete product by id
+    deleteProduct: builder.mutation({
+      query: (id) => ({
+        url: `admin/product/${id}`,
+        method: 'DELETE',
+      }),
+      //  Tell RTK Query this labeled cache is outdated
+      invalidatesTags: (result, error, id) => [{ type: 'Product', id }],
     }),
   }),
 })
@@ -50,4 +62,5 @@ export const {
   useGetProductsQuery,
   useCreateProductMutation,
   useGetProductByIdQuery,
+  useDeleteProductMutation,
 } = productApi

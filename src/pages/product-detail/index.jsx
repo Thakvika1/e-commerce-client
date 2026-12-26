@@ -8,6 +8,7 @@ import SecondarySection from './SecondarySection'
 import Title from './Title'
 
 const ProductDetail = () => {
+  
   const { id } = useParams()
 
   const { data, isLoading, error } = useGetProductByIdQuery(id)

@@ -18,7 +18,8 @@ const CartProduct = ({ item }) => {
         <div
           className="w-full sm:w-32 aspect-square rounded-lg  bg-cover bg-center shrink-0 border border-slate-200 dark:border-slate-700"
           style={{
-            backgroundImage: `url(${item.image ?? 'https://lh3.googleusercontent.com/aida-public/AB6AXuCrk1Dvy6VZd8L5LB-6MJWqZpKvT-1idW5CyRscZifmEefyI8gohGgbEUh8XZ9HRoL5Kd6Pd0yYCym3LiJGePEGgIlLJP3ntGYYHiBzcM6Fa2vKVr2OHkzon-SkNExsxZaoA4429g2AVJ2Bi-y1kPnxzyg12kjeXKVN6m2USJW0r0wxeJG5M4hjT1_6mPaXPoR9P37YdCGKrD69qhGkSyncxdJVDMlnfd_ZHpB9Udf4oPAwAlffYZi38aAyvTr2aBHrTruPmYUKjIo'}`,
+            // backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrk1Dvy6VZd8L5LB-6MJWqZpKvT-1idW5CyRscZifmEefyI8gohGgbEUh8XZ9HRoL5Kd6Pd0yYCym3LiJGePEGgIlLJP3ntGYYHiBzcM6Fa2vKVr2OHkzon-SkNExsxZaoA4429g2AVJ2Bi-y1kPnxzyg12kjeXKVN6m2USJW0r0wxeJG5M4hjT1_6mPaXPoR9P37YdCGKrD69qhGkSyncxdJVDMlnfd_ZHpB9Udf4oPAwAlffYZi38aAyvTr2aBHrTruPmYUKjIo')`,
+            backgroundImage: `url(${item.image} ?? 'https://lh3.googleusercontent.com/aida-public/AB6AXuCrk1Dvy6VZd8L5LB-6MJWqZpKvT-1idW5CyRscZifmEefyI8gohGgbEUh8XZ9HRoL5Kd6Pd0yYCym3LiJGePEGgIlLJP3ntGYYHiBzcM6Fa2vKVr2OHkzon-SkNExsxZaoA4429g2AVJ2Bi-y1kPnxzyg12kjeXKVN6m2USJW0r0wxeJG5M4hjT1_6mPaXPoR9P37YdCGKrD69qhGkSyncxdJVDMlnfd_ZHpB9Udf4oPAwAlffYZi38aAyvTr2aBHrTruPmYUKjIo')`,
           }}
         ></div>
         {/* <!-- Details --> */}

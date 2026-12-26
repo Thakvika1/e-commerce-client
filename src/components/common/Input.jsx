@@ -20,6 +20,7 @@ const Input = ({
       autoComplete={autoComplete}
       value={value}
       min={min}
+      // required
       required={required ?? true}
       className={`
         w-full h-12 px-4 rounded-default
